@@ -1,13 +1,13 @@
-# 11 个高星开源 Skill（SKILL.md）中文证券改配索引与补丁
+# 12 个高星开源 Skill（SKILL.md）中文证券改配索引与补丁
 
 > **版权与合规声明**：开源 Skill 是给大模型读的纯文本操作规范（`SKILL.md`），不是需要本地安装的软件工具。本页**不二次打包或镜像原仓库文件**，仅提供经核验的官方 GitHub 原仓链接、SPDX 开源协议、面向中国持牌证券投顾场景的原创改配要点与完整教程地址。  
-> **来源**：[财言家（Caiyanjia）· 学实操「精选 Skill」](https://www.caiyanjia.com/caiyanjia/practice)（2026-12-27 核验）。
+> **来源**：[财言家（Caiyanjia）· 学实操「精选 Skill」](https://www.caiyanjia.com/caiyanjia/practice)（2026-12-29 核验）。
 
 ---
 
-## 总览索引表（11 个独立高星开源仓库，零重复搬运）
+## 总览索引表（12 个独立高星开源仓库，零重复搬运）
 
-| # | 开源原仓与协议（2026-12-27 核验） | 对应原 Skill | 中文证券落地痛点 | 完整中文教程与 30 秒指令 |
+| # | 开源原仓与协议（2026-12-29 核验） | 对应原 Skill | 中文证券落地痛点 | 完整中文教程与 30 秒指令 |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (`MIT`) | `copy-editing` | 去 AI 味公版腔、保留事实与合规边界 | [投顾写稿总有“AI 味”？把七遍编辑法改配成证券改稿规范](https://www.caiyanjia.com/caiyanjia/practice/articles/open-skill-copy-editing-securities) |
 | 2 | [anthropics/skills](https://github.com/anthropics/skills) (`Apache-2.0`) | `doc-coauthoring` | 稳健客群季度陪伴信三段共创与空白窗口双盲测 | [先追问再分段最后换窗口盲测：写季度陪伴信](https://www.caiyanjia.com/caiyanjia/practice/articles/open-skill-doc-coauthoring-quarterly-letter) |
@@ -20,6 +20,7 @@
 | 9 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) (`MIT`) | `scientific-critical-thinking` | 30 秒排查高收益基金榜单与回测神文的 6 类统计偏误 | [刷屏的高收益基金榜单怎么验真？30 秒查出统计偏误](https://www.caiyanjia.com/caiyanjia/practice/articles/open-skill-scientific-critical-thinking-fund-ranking-audit) |
 | 10 | [obra/superpowers](https://github.com/obra/superpowers) (`MIT`) | `verification-before-completion` | 5 道发前证据门禁，30 秒拦住旧税率、假条号与委婉放行 | [别信 AI 说“核查无误”：30 秒开源证据门禁](https://www.caiyanjia.com/caiyanjia/practice/articles/open-skill-verification-before-completion-securities-audit) |
 | 11 | [imraywang/wewrite](https://github.com/imraywang/wewrite) (`MIT`) | `wewrite-review` | 按读者任务精简跨境基金（QDII）溢价率答疑、删无依据归因并核限定词 | [AI 改稿越改越长？用开源 WeWrite 精简投顾答疑](https://www.caiyanjia.com/caiyanjia/practice/articles/wewrite-qdii-premium-comparison) |
+| 12 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) (`MIT`) | `seo-geo` | 证券投教文前 30% 可引用结论块、结构化表格与出处核验改配 | [投教文不被 AI 搜索引用？用开源 seo-geo 做证券可引用性体检](https://www.caiyanjia.com/caiyanjia/practice/articles/open-skill-claude-seo-geo-securities-citability) |
 
 ---
 
