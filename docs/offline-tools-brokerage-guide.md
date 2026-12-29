@@ -1,11 +1,11 @@
-# 11 款券商办公机离线开源工具 IT 审批与部署速查
+# 12 款券商办公机离线开源工具 IT 审批与部署速查
 
-> **为什么需要离线开源工具？** 在中国证券行业严监管环境下，含客户信息、营业部内部流程、未脱敏直播录音、300 页年报 PDF 或 10 万行估值 CSV **严禁上传外部公域网站或在线工具**。本清单汇总 11 款经实测核验的 GitHub 开源本地工具，全部提供官方原仓链接、SPDX 协议与券商 IT 审批关注要点（**绝不提供第三方网盘或二次打包安装包**）。  
-> **来源**：[财言家（Caiyanjia）· 学实操「开源工具」](https://www.caiyanjia.com/caiyanjia/practice)（2026-12-27 核验）。
+> **为什么需要离线开源工具？** 在中国证券行业严监管环境下，含客户信息、营业部内部流程、未脱敏直播录音、300 页年报 PDF 或 10 万行估值 CSV **严禁上传外部公域网站或在线工具**。本清单汇总 12 款经实测核验的 GitHub 开源本地工具，全部提供官方原仓链接、SPDX 协议与券商 IT 审批关注要点（**绝不提供第三方网盘或二次打包安装包**）。  
+> **来源**：[财言家（Caiyanjia）· 学实操「开源工具」](https://www.caiyanjia.com/caiyanjia/practice)（2026-12-29 核验）。
 
 ---
 
-## 11 款离线开源工具全览（按业务链路分类）
+## 12 款离线开源工具全览（按业务链路分类）
 
 | # | 开源项目与协议 | 数据边界 | 解决的券商一线核心刚需 | 完整部署脚本与避坑教程 |
 | :---: | :--- | :---: | :--- | :--- |
@@ -20,6 +20,7 @@
 | 9 | [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop) (`GPL-3.0`) | `local_only` | 纯 GUI 离线画公募 REITs 穿透架构与内部泳道图，双轨 PNG 防泄密 | [用离线 Draw.io 几分钟画出高清金融机制图](https://www.caiyanjia.com/caiyanjia/practice/articles/local-drawio-desktop-offline-finance-diagrams) |
 | 10 | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) (`GPL-2.0`) | `local_only` | 窗口隔离企微弹窗、禁桌面音、安全区执业横幅与混合 MP4 防断电录课 | [OBS Studio 离线双画布与防穿帮录课实操](https://www.caiyanjia.com/caiyanjia/practice/articles/local-obs-studio-offline-dual-canvas-recording) |
 | 11 | [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) (`Apache-2.0`) | `local_only` | 几百张存量投教海报离线批量检索正文 + SHA256 图片指纹免跨轮重核（Windows 一键 `.bat`） | [Tesseract 离线批量查投教海报正文实操](https://www.caiyanjia.com/caiyanjia/practice/articles/local-tesseract-fee-image-audit) |
+| 12 | [microsoft/markitdown](https://github.com/microsoft/markitdown) (`MIT`) | `local_only` | 仅装 `[pdf,docx,pptx,xlsx,xls]` 离线组件，Windows 域控机一键批处理转 Markdown 并拦截扫描件 PDF | [投研资料怕泄密？微软 MarkItDown 离线转 Markdown](https://www.caiyanjia.com/caiyanjia/practice/articles/local-microsoft-markitdown-offline-docs-to-markdown) |
 
 ---
 
